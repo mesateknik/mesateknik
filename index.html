@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sancaktepe ve İstanbul Teknik Servis: Klima, Isıtma, Jeneratör | Mesa Teknik</title>
 <meta name="description" content="Mesa Teknik Hizmetler: İstanbul’da ısıtma, klima, jeneratör, elektrik ve havalandırma bakım ve arıza servisi. 2014’ten beri Sancaktepe merkezli, 7/24 acil hat: 0505 518 80 83.">
 <link rel="canonical" href="https://mesateknikhizmetler.com/">
@@ -13,6 +13,11 @@
 <meta property="og:title" content="Mesa Teknik Hizmetler | İstanbul Teknik Servis">
 <meta property="og:description" content="Isıtma, klima, jeneratör, elektrik ve havalandırma sistemlerinde bakım ve arıza servisi. İstanbul genelinde 7/24 acil destek.">
 <meta property="og:url" content="https://mesateknikhizmetler.com/">
+<link rel="icon" type="image/png" href="img/mesa-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Saira:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,217 +77,194 @@
   ]
 }
 </script>
-<style>
-:root{
-  --bg:#f6f8f7; --surface:#ffffff; --ink:#14201f; --muted:#51615f;
-  --brand:#0f3d3e; --brand-ink:#ffffff; --line:#d5dfdc; --accent:#e8a317; --accent-ink:#2a1d00;
-  --maxw:1040px;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0e1514; --surface:#162120; --ink:#e8f0ee; --muted:#9db0ac;
-    --brand:#7fd1c7; --brand-ink:#08201e; --line:#2a3a38; --accent:#f0b429; --accent-ink:#1d1400;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0e1514; --surface:#162120; --ink:#e8f0ee; --muted:#9db0ac;
-  --brand:#7fd1c7; --brand-ink:#08201e; --line:#2a3a38; --accent:#f0b429; --accent-ink:#1d1400;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3","Segoe UI",system-ui,-apple-system,Arial,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .6em;letter-spacing:-.01em}
-h1{font-size:clamp(2rem,5vw,3.2rem)}
-h2{font-size:clamp(1.4rem,3vw,1.9rem)}
-h3{font-size:1.15rem}
-p{margin:0 0 1em;max-width:68ch}
-a{color:var(--brand)}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
-header.top{background:var(--brand);color:var(--brand-ink)}
-header.top .wrap{display:flex;gap:16px;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
-header.top a{color:var(--brand-ink);text-decoration:none;font-weight:600}
-header.top nav{display:flex;gap:18px;flex-wrap:wrap}
-.hero{background:var(--brand);color:var(--brand-ink);padding:46px 0 58px}
-.hero .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center}
-@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}}
-.hero p{font-size:1.1rem;opacity:.92}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent}
-.btn.primary{background:var(--accent);color:var(--accent-ink)}
-.btn.ghost{border-color:currentColor;color:var(--brand-ink)}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.call{border:1px solid color-mix(in srgb,var(--brand-ink) 40%,transparent);border-radius:8px;padding:22px}
-.call h2{font-size:1.1rem;margin-bottom:.3em}
-.call .num{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:1.9rem;font-weight:700;color:var(--brand-ink);text-decoration:none;margin:.1em 0 .4em}
-.call ul{margin:0;padding:0;list-style:none;font-size:.97rem;opacity:.92}
-.call li{padding:3px 0}
-section{padding:46px 0;border-bottom:1px solid var(--line)}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.box{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px}
-.box h3{margin-bottom:.4em}
-.box p{margin:0 0 .6em;color:var(--muted)}
-.box a.more{font-weight:700;text-decoration:none}
-.box a.more:hover{text-decoration:underline}
-.feature{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:6px;padding:22px}
-.feature h2{margin-bottom:.4em}
-.areas{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 1em;padding:0}
-.areas li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.95rem}
-details{background:var(--surface);border:1px solid var(--line);border-radius:6px;margin-bottom:10px}
-summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style-position:inside}
-details p{padding:0 18px;margin:0 0 1em;color:var(--muted)}
-.contact{background:var(--brand);color:var(--brand-ink);border-bottom:0}
-.contact a{color:var(--brand-ink)}
-.contact .box{background:transparent;border-color:color-mix(in srgb,var(--brand-ink) 35%,transparent);color:var(--brand-ink)}
-.contact .box p{color:inherit;opacity:.92;margin:0}
-footer{padding:28px 0;color:var(--muted);font-size:.93rem}
-footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;gap:6px 18px;flex-wrap:wrap}
-.refs{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0 0 1.2em;padding:0}
-.refs li{display:flex;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:14px 22px;font-family:"Source Serif 4",Georgia,serif;font-size:1.2rem;font-weight:600}
-.refs img{display:block;height:56px;width:auto;max-width:160px;object-fit:contain;background:#fff;border-radius:4px;padding:4px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
 </head>
 <body>
-
 <header class="top">
   <div class="wrap">
-    <a href="/">Mesa Teknik Hizmetler</a>
+    <a class="brand" href="/"><img src="img/mesa-logo.png" alt="" width="44" height="44">Mesa Teknik Hizmetler</a>
     <nav aria-label="Ana menü">
       <a href="#hizmetler">Hizmetler</a>
       <a href="#neden-biz">Neden biz</a>
       <a href="#referanslar">Referanslar</a>
-      <a href="#sss">Sık sorulanlar</a>
+      <a href="#sss">Sorular</a>
       <a href="#iletisim">İletişim</a>
     </nav>
+    <a class="tel" href="tel:+905055188083">0505 518 80 83</a>
   </div>
 </header>
-
 <main>
 <div class="hero">
   <div class="wrap">
-    <div>
-      <h1>İstanbul’da ısıtma, klima, jeneratör ve havalandırma teknik servisi</h1>
-      <p>2014’ten beri Sancaktepe merkezli çalışıyoruz. Isıtma, soğutma, jeneratör, elektrik ve havalandırma sistemlerinizin bakımını ve arızasını İstanbul genelinde yapıyoruz.</p>
+    <div class="say">
+      <h1>Binanızın bütün teknik sistemlerine tek ekip bakar</h1>
+      <p>2014’ten beri Sancaktepe merkezli çalışıyoruz. İstanbul genelinde ısıtma, klima, jeneratör, elektrik ve havalandırma sistemlerinizin kurulumunu, bakımını ve arıza servisini yapıyoruz.</p>
       <div class="btns">
-        <a class="btn primary" href="tel:+905055188083">Hemen ara</a>
-        <a class="btn ghost" href="#iletisim">Servis talebi</a>
+        <a class="btn primary" href="#talep">Servis talebi oluştur</a>
+        <a class="btn ghost" href="https://wa.me/905055188083">WhatsApp’tan yaz</a>
       </div>
     </div>
-    <aside class="call" aria-label="Acil servis">
-      <h2>7/24 acil servis hattı</h2>
-      <a class="num" href="tel:+905055188083">0505 518 80 83</a>
-      <ul>
-        <li>İstanbul genelinde 2 saat içinde müdahale hedefi</li>
-        <li>Ücretsiz keşif, iş başlamadan net fiyat</li>
-        <li>Yazılı iş garantisi, orijinal yedek parça</li>
-      </ul>
-    </aside>
+    <div class="draw">
+      <svg class="kesit" data-sel="" viewBox="0 48 760 572" role="img" aria-label="Isıtma, soğutma, havalandırma, elektrik ve jeneratör sistemlerini gösteren bina kesiti" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#ffffff" stroke-width="2.5">
+<path d="M110 140H650V590H110Z"/>
+<path d="M118 148H642V252H118ZM118 268H642V372H118ZM118 388H642V492H118ZM118 508H642V582H118Z" stroke-width="1" opacity=".55"/>
+<path d="M20 500H110M650 500H740"/>
+</g>
+<g stroke="#ffffff" stroke-width="1" opacity=".5">
+<path d="M24 512l12-12M44 512l12-12M64 512l12-12M84 512l12-12M660 512l12-12M680 512l12-12M700 512l12-12M720 512l12-12"/>
+<path d="M110 170v54M118 170v54M110 290v54M118 290v54M650 170v54M642 170v54M650 290v54M642 290v54M642 410v82M650 410v82"/>
+<path d="M150 252v-30h44v30M158 222v-16h28v16M150 372v-30h44v30M158 342v-16h28v16M150 492v-30h44v30M158 462v-16h28v16"/>
+</g>
+<g class="lbl" fill="#d3e3e1" stroke="none" font-family="Saira, sans-serif" font-size="15">
+<text x="690" y="126" text-anchor="middle">Çatı</text><text x="690" y="205" text-anchor="middle">2. kat</text><text x="690" y="325" text-anchor="middle">1. kat</text><text x="690" y="445" text-anchor="middle">Zemin</text><text x="690" y="550" text-anchor="middle">Bodrum</text>
+</g>
+
+<g stroke="#8be3c6" class="sys" data-sys="havalandirma" stroke-width="2">
+<path d="M170 84H300V136H170ZM214 84V136M258 84V136"/><circle cx="192" cy="110" r="14"/><path d="M182 100l20 20M202 100l-20 20M224 128l24-36M268 98h22M268 110h22M268 122h22"/>
+<path d="M300 100H338V412M300 118H320V158H140V172H320V278H140V292H320V398H140V412H338"/>
+<path d="M165 172l-6 10h24l-6-10M245 172l-6 10h24l-6-10M165 292l-6 10h24l-6-10M245 292l-6 10h24l-6-10M165 412l-6 10h24l-6-10M245 412l-6 10h24l-6-10"/>
+<path class="pipe" d="M300 109H329V165H150M329 165V285H150M329 285V405H150" stroke-dasharray="4 8" stroke-width="1.6"/>
+</g>
+
+<g stroke="#8accff" class="sys" data-sys="sogutma" stroke-width="2">
+<path d="M440 88H590V136H440ZM440 104H590M490 104V136M540 104V136"/><ellipse cx="478" cy="82" rx="24" ry="6"/><ellipse cx="552" cy="82" rx="24" ry="6"/>
+<path class="pipe" d="M560 136V148M560 148H630V424M630 184H616M630 304H616M630 424H616"/>
+<path d="M570 136V156H622V176M622 196V296M622 316V416" stroke-width="1.2"/>
+<path d="M548 174H616V196H548ZM554 190H610M548 294H616V316H548ZM554 310H610M548 414H616V436H548ZM554 430H610"/>
+<path d="M560 204l-5 9M582 204v9M604 204l5 9M560 324l-5 9M582 324v9M604 324l5 9M560 444l-5 9M582 444v9M604 444l5 9" stroke-width="1.4"/>
+</g>
+
+<g stroke="#ff9a70" class="sys" data-sys="isitma" stroke-width="2">
+<path d="M470 520H530V580H470ZM482 552H518V572H482Z"/><circle cx="500" cy="536" r="7"/><path d="M493 570q-4-8 4-14q0 6 5 5q5 4 0 9"/>
+<path class="pipe" d="M470 530H424V232H448M424 352H448M424 472H448"/>
+<path d="M470 562H412V244H448M412 364H448M412 484H448" stroke-width="1.2"/>
+<path d="M448 222H520V248H448ZM460 222V248M472 222V248M484 222V248M496 222V248M508 222V248M448 342H520V368H448ZM460 342V368M472 342V368M484 342V368M496 342V368M508 342V368M448 462H520V488H448ZM460 462V488M472 462V488M484 462V488M496 462V488M508 462V488"/>
+</g>
+
+<g stroke="#ffd666" class="sys" data-sys="elektrik" stroke-width="2">
+<path d="M330 522H372V580H330ZM338 530H364V544H338ZM340 554v14M348 554v14M356 554v14"/>
+<path class="pipe" d="M372 536H390V156H510M390 276H510M390 396H510"/>
+<path d="M440 156v14M428 180q0-10 12-10t12 10ZM510 156v14M498 180q0-10 12-10t12 10ZM440 276v14M428 300q0-10 12-10t12 10ZM510 276v14M498 300q0-10 12-10t12 10ZM440 396v14M428 420q0-10 12-10t12 10ZM510 396v14M498 420q0-10 12-10t12 10Z"/>
+</g>
+
+<g stroke="#e2c4ff" class="sys" data-sys="jenerator" stroke-width="2">
+<path d="M140 534H210V572H140ZM210 540H254V568H210ZM132 580H264M150 572v8M246 568v12M152 544h46M152 552h46M152 560h46"/><circle cx="232" cy="554" r="9"/>
+<path d="M156 534V518H84V452M94 452H74M84 440v-10M76 442l-5-8M92 442l5-8"/>
+<path class="pipe" d="M254 554H330"/>
+</g>
+<g class="lbl" fill="#ffffff" stroke="none" font-family="Saira, sans-serif" font-size="15" text-anchor="middle">
+<text x="235" y="70">Klima santrali</text><text x="515" y="66">Chiller</text><text x="198" y="612">Jeneratör</text><text x="351" y="612">Elektrik panosu</text><text x="500" y="612">Kazan</text>
+</g>
+</svg>
+      <div class="picks" role="group" aria-label="Çizimde sistem seçin"><button type="button" data-pick="" aria-pressed="true">Tümü</button><button type="button" data-pick="isitma" aria-pressed="false">Isıtma</button><button type="button" data-pick="sogutma" aria-pressed="false">Soğutma</button><button type="button" data-pick="havalandirma" aria-pressed="false">Havalandırma</button><button type="button" data-pick="elektrik" aria-pressed="false">Elektrik</button><button type="button" data-pick="jenerator" aria-pressed="false">Jeneratör</button></div>
+      <div class="panel" aria-live="polite"><div data-for=""><h2>Çizimden bir sistem seçin</h2><p>Hattın binada nereden geçtiğini ve o sistemde hangi işleri yaptığımızı görün.</p></div><div data-for="isitma" hidden><h2>Isıtma sistemleri</h2><p>Kombi, kazan, radyatör ve merkezi ısıtma sistemlerinde kurulum, bakım ve onarım. <a href="isitma.html">Ayrıntılar</a></p></div><div data-for="sogutma" hidden><h2>Soğutma ve klima</h2><p>Split, VRF, chiller ve endüstriyel soğutma sistemlerinde bakım ve arıza çözümleri. <a href="sogutma.html">Ayrıntılar</a></p></div><div data-for="havalandirma" hidden><h2>Havalandırma</h2><p>Merkezi ve lokal havalandırma sistemlerinin kurulumu ve bakımı. <a href="havalandirma.html">Ayrıntılar</a></p></div><div data-for="elektrik" hidden><h2>Elektrik tesisatı</h2><p>Güç dağıtımı, pano montajı, kablo döşeme ve elektrik altyapı projeleri. <a href="elektrik.html">Ayrıntılar</a></p></div><div data-for="jenerator" hidden><h2>Jeneratör servisi</h2><p>Dizel ve doğalgaz jeneratörlerde bakım, onarım ve acil müdahale. <a href="jenerator.html">Ayrıntılar</a></p></div></div>
+    </div>
   </div>
 </div>
-
-<section id="hizmetler">
+<section class="acil" aria-label="Acil servis">
   <div class="wrap">
-    <h2>Hizmetlerimiz</h2>
-    <p>Her sistem için kurulum, periyodik bakım ve arıza giderme hizmeti veriyoruz. Aradığınız hizmeti seçip ayrıntılara geçin.</p>
-    <div class="grid">
-      <div class="box"><h3>Isıtma sistemleri</h3><p>Kombi, kazan, radyatör ve merkezi ısıtma sistemlerinde kurulum, bakım ve onarım.</p><a class="more" href="isitma.html">Isıtma sistemleri servisi</a></div>
-      <div class="box"><h3>Soğutma ve klima</h3><p>Split, VRF, chiller ve endüstriyel soğutma sistemlerinde bakım ve arıza çözümleri.</p><a class="more" href="sogutma.html">Klima ve soğutma servisi</a></div>
-      <div class="box"><h3>Jeneratör servisi</h3><p>Dizel ve doğalgaz jeneratörlerde bakım, onarım ve acil müdahale.</p><a class="more" href="jenerator.html">Jeneratör bakım ve arıza</a></div>
-      <div class="box"><h3>Elektrik tesisatı</h3><p>Güç dağıtımı, pano montajı, kablo döşeme ve elektrik altyapı projeleri.</p><a class="more" href="elektrik.html">Elektrik tesisatı hizmeti</a></div>
-      <div class="box"><h3>Periyodik bakım</h3><p>Sözleşmeli bakım programlarıyla arızaları önceden önleyin, maliyeti kontrol altında tutun.</p><a class="more" href="bakim.html">Periyodik bakım programları</a></div>
-      <div class="box"><h3>Havalandırma</h3><p>Merkezi ve lokal havalandırma sistemlerinin kurulumu ve bakımı.</p><a class="more" href="havalandirma.html">Havalandırma sistemleri</a></div>
-      <div class="box"><h3>Acil servis</h3><p>7/24 acil müdahale ekibimiz İstanbul genelinde en kısa sürede yanınızda.</p><a class="more" href="acil.html">Acil servis 7/24</a></div>
+    <p>Acil arızada hat 7/24 açık. İstanbul genelinde hedefimiz 2 saat içinde müdahale.</p>
+    <a href="tel:+905055188083">0505 518 80 83</a>
+  </div>
+</section>
+
+<section id="hizmetler" class="wrap">
+  <h2>Kuruyor, bakımını yapıyor, arızasını gideriyoruz</h2>
+  <div class="list">
+      <article><h3><a href="isitma.html">Isıtma sistemleri</a></h3><p>Kombi, kazan, radyatör ve merkezi ısıtma sistemlerinde kurulum, bakım ve onarım.</p></article>
+      <article><h3><a href="sogutma.html">Soğutma ve klima</a></h3><p>Split, VRF, chiller ve endüstriyel soğutma sistemlerinde bakım ve arıza çözümleri.</p></article>
+      <article><h3><a href="jenerator.html">Jeneratör servisi</a></h3><p>Dizel ve doğalgaz jeneratörlerde bakım, onarım ve acil müdahale.</p></article>
+      <article><h3><a href="elektrik.html">Elektrik tesisatı</a></h3><p>Güç dağıtımı, pano montajı, kablo döşeme ve elektrik altyapı projeleri.</p></article>
+      <article><h3><a href="havalandirma.html">Havalandırma</a></h3><p>Merkezi ve lokal havalandırma sistemlerinin kurulumu ve bakımı.</p></article>
+      <article><h3><a href="nem-alma-santrali-bakim-ariza.html">Nem alma santrali</a></h3><p>Havuz, depo ve üretim alanlarındaki nem alma santrallerinde periyodik bakım ve arıza servisi.</p></article>
+      <article><h3><a href="bakim.html">Periyodik bakım</a></h3><p>Sözleşmeli bakım programlarıyla arızaları önleyin, maliyeti kontrol altında tutun.</p></article>
+      <article><h3><a href="acil.html">Acil servis</a></h3><p>İstanbul genelinde 7/24 acil müdahale.</p></article>
+  </div>
+</section>
+
+<section id="referanslar" class="tint">
+  <div class="wrap split">
+    <div>
+      <h2>Okulların teknik sistemlerine servis veriyoruz</h2>
+      <p>Okullar ısıtma, havalandırma ve elektrik sistemlerinin kesintisiz çalışmasına ihtiyaç duyar. Eğitim kurumlarındaki deneyimimizle bu markalara çözüm ortağı olduk.</p>
+      <ul class="refs">
+        <li class="dark"><img src="img/bahcesehir-koleji-logo.svg" alt="Bahçeşehir Koleji" width="294" height="52"></li>
+        <li><img src="img/doga-koleji-logo.png" alt="Doğa Koleji" width="360" height="617"></li>
+      </ul>
     </div>
+    <dl class="why" id="neden-biz">
+      <div><dt>Yazılı iş garantisi</dt><dd>Tüm hizmetlerimizde yazılı iş garantisi veriyor, yalnızca garantili orijinal yedek parça kullanıyoruz.</dd></div>
+      <div><dt>Önce net fiyat, sonra iş</dt><dd>Keşif ücretsiz. Fiyatı iş başlamadan öğrenirsiniz, gizli maliyet çıkmaz.</dd></div>
+      <div><dt>Belgeli ekip</dt><dd>Mühendis ve teknisyenlerimiz mesleki belgeye sahip ve ilgili sistemlerde deneyimli.</dd></div>
+      <div><dt>Hızlı müdahale</dt><dd>İstanbul genelinde 2 saat içinde yanınızda olmayı hedefliyoruz. Acil hat 7/24 açık.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="feature">
-      <h2>Nem alma santrali bakımı ve arıza servisi</h2>
-      <p>Havuz, depo ve üretim alanlarındaki nem alma santrallerinin periyodik bakımını ve arıza gidermesini yapıyoruz. Cihaz nem çekmiyor, tavan damlıyor veya serpantin buzlanıyorsa ekibimiz yerinde arıza tespiti yapar.</p>
-      <p><a href="nem-alma-santrali-bakim-ariza.html">Nem alma santrali bakım ve arıza servisi sayfasına gidin</a></p>
+<section id="talep" class="wrap talep">
+  <h2>Servis talebi oluşturun</h2>
+  <p class="intro">Formu doldurun, mesajınız hazırlansın. WhatsApp’ta açıp gönderdiğinizde talebiniz bize ulaşır.</p>
+  <form class="antet" id="talep-formu">
+    <div class="fields">
+      <fieldset>
+        <legend>Talep türü</legend>
+        <label><input type="radio" name="tur" value="Arıza bildirimi" checked><span>Arıza bildirimi</span></label>
+        <label><input type="radio" name="tur" value="Bakım talebi"><span>Bakım talebi</span></label>
+        <label><input type="radio" name="tur" value="Fiyat teklifi"><span>Fiyat teklifi</span></label>
+      </fieldset>
+      <div class="two">
+        <p><label for="f-sistem">Sistem</label><select id="f-sistem" name="sistem"><option selected>Isıtma sistemleri</option><option>Soğutma ve klima</option><option>Jeneratör servisi</option><option>Elektrik tesisatı</option><option>Havalandırma</option><option>Nem alma santrali</option><option>Periyodik bakım</option><option>Acil servis</option></select></p>
+        <p><label for="f-ilce">İlçe</label><input id="f-ilce" name="ilce" type="text" placeholder="Örneğin Ümraniye"></p>
+      </div>
+      <p><label for="f-cihaz">Cihazın markası ve modeli</label><input id="f-cihaz" name="cihaz" type="text" placeholder="Bilmiyorsanız boş bırakın"></p>
+      <p><label for="f-sorun">Sorun veya ihtiyaç</label><textarea id="f-sorun" name="sorun" rows="4" placeholder="Ne oluyor, ne zamandır sürüyor?"></textarea></p>
     </div>
-  </div>
-</section>
-
-<section id="neden-biz">
-  <div class="wrap">
-    <h2>Neden Mesa Teknik?</h2>
-    <div class="grid">
-      <div class="box"><h3>Hızlı müdahale</h3><p>İstanbul genelinde 2 saat içinde ekibimizi yanınıza göndermeyi hedefliyoruz. Acil durumlarda 7/24 destek veriyoruz.</p></div>
-      <div class="box"><h3>Yazılı iş garantisi</h3><p>Tüm hizmetlerimizde yazılı iş garantisi veriyor, yalnızca garantili orijinal yedek parça kullanıyoruz.</p></div>
-      <div class="box"><h3>Sertifikalı ekip</h3><p>Mühendis ve teknisyenlerimiz mesleki belgeye sahip ve ilgili sistemlerde deneyimli.</p></div>
-      <div class="box"><h3>Şeffaf fiyat</h3><p>Keşif ücretsiz. İş başlamadan net fiyat teklifi verir, gizli maliyet çıkarmayız.</p></div>
+    <div class="preview">
+      <h3>Göndereceğiniz mesaj</h3>
+      <p id="mesaj">Merhaba, arıza bildirimi için yazıyorum.
+Sistem: Isıtma sistemleri</p>
+      <a class="btn primary" id="wa" href="https://wa.me/905055188083">WhatsApp’ta aç</a>
+      <a class="btn ghost" id="posta" href="mailto:mevlut.sahin@mesateknikhizmetler.com">E-postada aç</a>
     </div>
-  </div>
+  </form>
 </section>
 
-<section id="referanslar">
-  <div class="wrap">
-    <h2>Referanslarımız</h2>
-    <p>Okullar ısıtma, havalandırma ve elektrik sistemlerinin kesintisiz çalışmasına ihtiyaç duyan kurumlardır. Eğitim kurumlarında teknik servis tecrübemizle şu markalara çözüm ortağı olduk:</p>
-    <ul class="refs">
-      <li><img src="img/bahcesehir-koleji-logo.png" alt="Bahçeşehir Koleji logosu" width="160" height="56" loading="lazy" onerror="this.remove()"><span>Bahçeşehir Koleji</span></li>
-      <li><img src="img/doga-koleji-logo.png" alt="Doğa Koleji logosu" width="160" height="56" loading="lazy" onerror="this.remove()"><span>Doğa Koleji</span></li>
-    </ul>
-    <p>Kurumunuz için bakım programı veya keşif talep etmek için <a href="#iletisim">bizimle iletişime geçin</a>.</p>
-  </div>
-</section>
-
-<section id="hakkimizda">
-  <div class="wrap">
+<section id="hakkimizda" class="wrap split about">
+  <div>
     <h2>Mesa Teknik Hizmetler kimdir?</h2>
     <p>Mesa Teknik Hizmetler, 2014’ten bu yana İstanbul’da teknik servis hizmeti veren, Sancaktepe merkezli bir firmadır. Isıtma, soğutma, jeneratör, elektrik ve havalandırma sistemlerinde uzmanlaşan ekibimiz, güncel teknoloji ve orijinal yedek parçalarla kalıcı çözümler üretir.</p>
+  </div>
+  <div>
     <h3>Hizmet bölgelerimiz</h3>
-    <ul class="areas">
-      <li>Sancaktepe</li><li>Ümraniye</li><li>Çekmeköy</li><li>Ataşehir</li><li>Sultanbeyli</li><li>Pendik</li><li>Kartal</li><li>Maltepe</li><li>Kadıköy</li><li>Üsküdar</li><li>Beylikdüzü</li><li>Esenyurt</li>
-    </ul>
+    <ul class="areas"><li>Sancaktepe</li><li>Ümraniye</li><li>Çekmeköy</li><li>Ataşehir</li><li>Sultanbeyli</li><li>Pendik</li><li>Kartal</li><li>Maltepe</li><li>Kadıköy</li><li>Üsküdar</li><li>Beylikdüzü</li><li>Esenyurt</li></ul>
     <p>Listede olmayan ilçeler için de bize ulaşabilirsiniz; İstanbul genelinde çağrı alıyoruz.</p>
   </div>
 </section>
 
-<section id="sss">
-  <div class="wrap">
-    <h2>Sık sorulan sorular</h2>
+<section id="sss" class="wrap split faq">
+  <h2>Sık sorulan sorular</h2>
+  <div>
+    <details open><summary>Arıza çağrısında ne kadar sürede müdahale ediyorsunuz?</summary><p>İstanbul genelinde 2 saat içinde müdahale etmeyi hedefliyoruz. Acil çağrılar için 7/24 hat açıktır.</p></details>
     <details><summary>Hangi hizmetleri veriyorsunuz?</summary><p>Isıtma sistemleri, klima ve soğutma, jeneratör servisi, elektrik tesisatı, periyodik bakım ve havalandırma sistemlerinde kurulum, bakım ve arıza hizmeti veriyoruz. Nem alma santralleri için yalnızca bakım ve arıza servisi sunuyoruz.</p></details>
     <details><summary>İstanbul’un hangi bölgelerine hizmet veriyorsunuz?</summary><p>Merkezimiz Sancaktepe’de. Anadolu Yakası ilçelerine en hızlı ulaşıyoruz, İstanbul genelinde de çağrı alıyoruz.</p></details>
-    <details><summary>Arıza çağrısında ne kadar sürede müdahale ediyorsunuz?</summary><p>İstanbul genelinde 2 saat içinde müdahale etmeyi hedefliyoruz. Acil çağrılar için 7/24 hat açıktır.</p></details>
     <details><summary>Keşif ücretli mi?</summary><p>Hayır. Keşif ücretsizdir ve iş başlamadan net fiyat teklifi verilir.</p></details>
     <details><summary>Sözleşmeli periyodik bakım yapıyor musunuz?</summary><p>Evet. Arızaları önlemek ve maliyeti kontrol altında tutmak için sözleşmeli periyodik bakım programları sunuyoruz.</p></details>
   </div>
 </section>
-
-<section class="contact" id="iletisim">
-  <div class="wrap">
-    <h2>Servis talebi</h2>
-    <p>Arıza ya da bakım talebiniz için bizi arayın veya WhatsApp’tan yazın. Cihazın marka, model ve sorununu belirtmeniz işi hızlandırır.</p>
-    <div class="grid">
-      <div class="box"><h3>Telefon</h3><p><a href="tel:+905055188083">0505 518 80 83</a></p></div>
-      <div class="box"><h3>WhatsApp</h3><p><a href="https://wa.me/905055188083">Mesaj gönderin</a></p></div>
-      <div class="box"><h3>E-posta</h3><p><a href="mailto:mevlut.sahin@mesateknikhizmetler.com">mevlut.sahin@mesateknikhizmetler.com</a></p></div>
-      <div class="box"><h3>Adres</h3><p>Akpınar Mah. Piri Reis Cad. No:38<br>Sancaktepe / İstanbul</p></div>
-      <div class="box"><h3>Çalışma saatleri</h3><p>Pazartesi–Cuma 08:00–18:00<br>Cumartesi 09:00–15:00<br>Acil çağrı 7/24</p></div>
-    </div>
-  </div>
-</section>
 </main>
 
-<footer>
+<footer id="iletisim">
   <div class="wrap">
-    <ul>
-      <li><a href="isitma.html">Isıtma sistemleri</a></li>
-      <li><a href="sogutma.html">Klima ve soğutma</a></li>
-      <li><a href="jenerator.html">Jeneratör servisi</a></li>
-      <li><a href="elektrik.html">Elektrik tesisatı</a></li>
-      <li><a href="bakim.html">Periyodik bakım</a></li>
-      <li><a href="havalandirma.html">Havalandırma</a></li>
-      <li><a href="nem-alma-santrali-bakim-ariza.html">Nem alma santrali bakımı</a></li>
-      <li><a href="acil.html">Acil servis</a></li>
-    </ul>
-    © Mesa Teknik Hizmetler. Sancaktepe / İstanbul.
+    <div class="cells">
+      <div><h2>Mesa Teknik Hizmetler</h2><p>Akpınar Mah. Piri Reis Cad. No:38<br>Sancaktepe / İstanbul</p></div>
+      <div><h2>Çalışma saatleri</h2><p>Pazartesi–Cuma 08:00–18:00<br>Cumartesi 09:00–15:00<br>Acil çağrı 7/24</p></div>
+      <div><h2>İletişim</h2><p><a href="tel:+905055188083">0505 518 80 83</a><br><a href="https://wa.me/905055188083">WhatsApp’tan yazın</a><br><a class="mail" href="mailto:mevlut.sahin@mesateknikhizmetler.com">mevlut.sahin@<wbr>mesateknikhizmetler.com</a></p></div>
+    </div>
+    <ul><li><a href="isitma.html">Isıtma sistemleri</a></li><li><a href="sogutma.html">Soğutma ve klima</a></li><li><a href="jenerator.html">Jeneratör servisi</a></li><li><a href="elektrik.html">Elektrik tesisatı</a></li><li><a href="havalandirma.html">Havalandırma</a></li><li><a href="nem-alma-santrali-bakim-ariza.html">Nem alma santrali</a></li><li><a href="bakim.html">Periyodik bakım</a></li><li><a href="acil.html">Acil servis</a></li></ul>
+    <p class="copy">© Mesa Teknik Hizmetler. Sancaktepe / İstanbul.</p>
   </div>
 </footer>
-
+<div class="bar"><a href="tel:+905055188083">Hemen ara</a><a href="https://wa.me/905055188083">WhatsApp</a></div>
+<script src="js/site.js" defer></script>
 </body>
 </html>
