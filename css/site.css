@@ -116,6 +116,7 @@ footer .wrap{padding-block:64px 40px}
 .cells h2{font-size:21px;font-weight:600;margin-bottom:8px}
 .cells p{color:var(--pale);line-height:1.75}
 .mail{overflow-wrap:anywhere;font-size:16px}
+.cells .map{display:inline-block;margin-top:6px;font-weight:600;color:#fff}
 .copy{margin-top:20px;color:var(--pale);font-size:15px}
 .bar{display:none}
 
