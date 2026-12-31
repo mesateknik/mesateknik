@@ -110,6 +110,13 @@ section.split>.foto{margin-top:0}
 .cift{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cift img{height:100%}
 .genis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;margin-top:32px;border:0}
+.split h2+p{color:var(--soft);max-width:38em}
+.adim{margin:22px 0 0;padding-left:1.3em;color:var(--soft)}
+.adim li{padding:7px 0 7px 6px}
+.adim li::marker{color:var(--petrol);font-weight:600}
+.uc{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.uc dd a{font-weight:600;color:#a83c0c}
+.son{margin-top:8px;color:var(--soft)}
 .saha{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .saha li:first-child{grid-column:span 2;grid-row:span 2}
 .saha a{display:flex;flex-direction:column;height:100%;background:var(--petrol);color:#fff;text-decoration:none}
@@ -119,6 +126,7 @@ section.split>.foto{margin-top:0}
 .saha span{padding:10px 14px;font-weight:600;font-size:16px;line-height:1.35}
 
 .about,.faq{border-top:1.5px solid}
+.faq.flush{border-top:0}
 .areas{list-style:none;margin:16px 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .areas li{border:1.5px solid #6c8887;border-radius:4px;padding:5px 12px;font-size:16px}
 .faq{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
@@ -143,7 +151,7 @@ footer .wrap{padding-block:64px 40px}
 
 @media(max-width:900px){
   .hero .wrap,.split,.faq,.antet{grid-template-columns:minmax(0,1fr)}
-  .cells,.list,.genis{grid-template-columns:minmax(0,1fr)}
+  .cells,.list,.genis,.uc{grid-template-columns:minmax(0,1fr)}
   .saha{grid-template-columns:repeat(2,minmax(0,1fr))}
   .saha li:first-child{grid-row:auto}
   .saha img{height:220px}
