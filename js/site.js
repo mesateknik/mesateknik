@@ -12,6 +12,9 @@ document.querySelectorAll('[data-pick]').forEach(function (button) {
   });
 });
 
+// Talepleri e-postaya ileten Google Apps Script (mevlut.sahin hesabında, 'Mesa web sitesi talep formu')
+var TALEP_ADRESI = 'https://script.google.com/macros/s/AKfycbwUN12xOhqQgBEXEO98FkbJm3bAIFxK94MtkA1HHUo-THVWFEiOcILJYtTr6Smm4aMH/exec';
+
 // Servis talebi formu: talebi e-postaya iletir, aynı metni WhatsApp için de hazırlar
 var form = document.getElementById('talep-formu');
 if (form) {
@@ -36,14 +39,12 @@ if (form) {
     button.textContent = 'Gönderiliyor…';
     durum.textContent = '';
     var stop = new AbortController();
-    var timer = setTimeout(function () { stop.abort(); }, 20000);
-    fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+    var timer = setTimeout(function () { stop.abort(); }, 30000);
+    fetch(TALEP_ADRESI, {
       method: 'POST',
       signal: stop.signal,
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' }, // Apps Script ön istek (preflight) kabul etmez
       body: JSON.stringify({
-        _subject: 'Web sitesi: ' + get('tur') + ', ' + get('sistem'),
-        _template: 'table',
         _honey: form.elements._honey.value,
         'Talep türü': get('tur'),
         'Sistem': get('sistem'),
