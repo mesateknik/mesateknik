@@ -1,10 +1,12 @@
-// Ana sayfadaki bina çizimi: seçilen sistemi öne çıkarır
+// Ana sayfadaki bina çizimi: seçim yokken bütün sistemler, seçilince yalnızca o sistem çalışır.
+// Seçili düğmeye yeniden basmak bütün sistemleri geri açar.
 document.querySelectorAll('[data-pick]').forEach(function (button) {
   button.addEventListener('click', function () {
-    var key = button.dataset.pick;
+    var secili = button.getAttribute('aria-pressed') === 'true';
+    var key = secili ? '' : button.dataset.pick;
     document.querySelector('.kesit').dataset.sel = key;
     document.querySelectorAll('[data-pick]').forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b === button));
+      b.setAttribute('aria-pressed', String(b === button && !secili));
     });
     document.querySelectorAll('[data-for]').forEach(function (p) {
       p.hidden = p.dataset.for !== key;
